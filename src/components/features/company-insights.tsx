@@ -67,7 +67,7 @@ export default function CompanyInsights() {
       {insights && (
         <Card className="animate-in fade-in-50">
           <CardHeader>
-            <CardTitle className="flex items-center"><Building className="mr-2 text-primary" />{companyName}</CardTitle>
+            <CardTitle as="h3" className="flex items-center"><Building className="mr-2 text-primary" />{companyName}</CardTitle>
             <CardDescription>{insights.companyOverview}</CardDescription>
           </CardHeader>
           <CardContent>

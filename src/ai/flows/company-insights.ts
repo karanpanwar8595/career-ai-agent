@@ -41,7 +41,7 @@ const getCompanyInsightsPrompt = ai.definePrompt({
 
   Company Name: {{{companyName}}}
 
-  Output the information in a structured format as described by the output schema.`, 
+  Output the information in a structured format as described by the output schema.`,
 });
 
 const getCompanyInsightsFlow = ai.defineFlow(
