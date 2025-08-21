@@ -64,7 +64,7 @@ export default function ResumeParser() {
       {resumeData && (
         <Card className="animate-in fade-in-50">
           <CardHeader>
-            <CardTitle asChild as="h3"><h3>Parsed Resume Data</h3></CardTitle>
+            <CardTitle>Parsed Resume Data</CardTitle>
             <CardDescription>Here's the information we extracted from your resume.</CardDescription>
           </CardHeader>
           <CardContent className="space-y-6">

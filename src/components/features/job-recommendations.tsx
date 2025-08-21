@@ -75,7 +75,7 @@ export default function JobRecommendations() {
             {recommendations.jobRecommendations.map((job, index) => (
               <Card key={index} className="flex flex-col animate-in fade-in-50">
                 <CardHeader>
-                  <CardTitle asChild as="h3"><h3>{job.jobTitle}</h3></CardTitle>
+                  <CardTitle>{job.jobTitle}</CardTitle>
                   <CardDescription>{job.company} - {job.location}</CardDescription>
                 </CardHeader>
                 <CardContent className="flex-grow space-y-4">
@@ -98,7 +98,7 @@ export default function JobRecommendations() {
           </div>
           <Card>
             <CardHeader>
-              <CardTitle asChild as="h3"><div className="flex items-center"><Lightbulb className="mr-2 text-primary"/>Skills Gap Analysis</div></CardTitle>
+              <CardTitle><div className="flex items-center"><Lightbulb className="mr-2 text-primary"/>Skills Gap Analysis</div></CardTitle>
               <CardDescription>An analysis of your skills and how to improve.</CardDescription>
             </CardHeader>
             <CardContent>
